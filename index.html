@@ -3,10 +3,104 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Habitly</title>
+  <title>Habitly — Daily Habit Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Habitly</h1>
-  <p>Disha Patil</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-logo" aria-hidden="true">🌱</span>
+        <h1 class="brand-name">Habitly</h1>
+      </div>
+      <p class="current-date">Tuesday, 1 December</p>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="stats-section" aria-label="Summary statistics">
+      <h2 class="section-title">Overview</h2>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <p class="stat-label">Done today</p>
+          <p class="stat-value">3/5</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-label">Best streak</p>
+          <p class="stat-value">12 days</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-label">This week</p>
+          <p class="stat-value">78%</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="habits-section" aria-label="Daily habits">
+      <div class="section-header">
+        <h2 class="section-title">Today's Habits</h2>
+        <p class="section-subtitle">Stay consistent one small step at a time</p>
+      </div>
+
+      <div class="habits-grid">
+        <article class="habit-card">
+          <div class="habit-top">
+            <span class="habit-emoji" aria-hidden="true">💧</span>
+            <span class="habit-streak">7 days</span>
+          </div>
+          <h3 class="habit-name">Drink 2.5L Water</h3>
+          <button type="button" class="complete-btn">Complete</button>
+        </article>
+
+        <article class="habit-card">
+          <div class="habit-top">
+            <span class="habit-emoji" aria-hidden="true">💻</span>
+            <span class="habit-streak">12 days</span>
+          </div>
+          <h3 class="habit-name">Code for 1 Hour</h3>
+          <button type="button" class="complete-btn">Complete</button>
+        </article>
+
+        <article class="habit-card">
+          <div class="habit-top">
+            <span class="habit-emoji" aria-hidden="true">📚</span>
+            <span class="habit-streak">5 days</span>
+          </div>
+          <h3 class="habit-name">Read 15 Pages</h3>
+          <button type="button" class="complete-btn">Complete</button>
+        </article>
+
+        <article class="habit-card">
+          <div class="habit-top">
+            <span class="habit-emoji" aria-hidden="true">🏃‍♀️</span>
+            <span class="habit-streak">9 days</span>
+          </div>
+          <h3 class="habit-name">Morning Walk</h3>
+          <button type="button" class="complete-btn">Complete</button>
+        </article>
+
+        <article class="habit-card">
+          <div class="habit-top">
+            <span class="habit-emoji" aria-hidden="true">🧘‍♀️</span>
+            <span class="habit-streak">4 days</span>
+          </div>
+          <h3 class="habit-name">Evening Stretch</h3>
+          <button type="button" class="complete-btn">Complete</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Built with the CodGen Frontend Internship | codgen.in</p>
+    </div>
+  </footer>
 </body>
 </html>
