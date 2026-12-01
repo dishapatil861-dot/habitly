@@ -227,6 +227,12 @@ body {
   transform: translateY(-1px);
 }
 
+.complete-btn:focus-visible,
+.habit-card:focus-within {
+  outline: 2px solid var(--color-teal-dark);
+  outline-offset: 2px;
+}
+
 /* Footer */
 .site-footer {
   background-color: var(--color-surface);
@@ -258,6 +264,13 @@ body {
   .stats-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-3);
+  }
+}
+
+/* Desktop 3-Column Grid (1024px+) */
+@media (min-width: 1024px) {
+  .habits-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
